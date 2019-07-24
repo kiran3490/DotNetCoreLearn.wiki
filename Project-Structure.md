@@ -18,5 +18,9 @@ As we can see `<TargetFramework>netcoreapp2.2</TargetFramework>`
 This specifies target framework for application
 To specify target framework we use Target Framework Moniker (TFM)
 
-. tbl ("NAME", "Abbreviation", "TFM" \ .NET Framework, net, net451 )
-
+| NAME           | Abbreviation | TFM           |
+|----------------|--------------|---------------|
+| .NET Framework | net          | net451        |
+| .NET Framework | net          | net472        |
+| .NET Core      | netcoreapp   | netcoreapp1.0 |
+| .NET Core      | netcoreapp   | netcoreapp2.0 |
