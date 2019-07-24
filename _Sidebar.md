@@ -1,3 +1,3 @@
-[Basic Information](Basic Information)
+[Basic Information](https://github.com/kiran3490/DotNetCoreLearn/wiki/Create-Project)
 [Create Project](https://github.com/kiran3490/DotNetCoreLearn/wiki/Create-Project)
-[Code Discussion](Code Discussion)
+[Code Discussion](https://github.com/kiran3490/DotNetCoreLearn/wiki/Create-Project)
