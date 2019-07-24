@@ -14,9 +14,11 @@ Let's understand project file content.
 
 [[Images/NetCoreProjectFileContent.jpg]]
 
-As we can see `<TargetFramework>netcoreapp2.2</TargetFramework>`
-This specifies target framework for application
-To specify target framework we use Target Framework Moniker (TFM)
+## DOT NET CORE Target Framework
+
+`<TargetFramework>netcoreapp2.2</TargetFramework>` specifies target framework for application.
+
+**To specify target framework we use Target Framework Moniker (TFM)**
 
 | NAME           | Abbreviation | TFM           |
 |----------------|--------------|---------------|
@@ -24,3 +26,14 @@ To specify target framework we use Target Framework Moniker (TFM)
 | .NET Framework | net          | net472        |
 | .NET Core      | netcoreapp   | netcoreapp1.0 |
 | .NET Core      | netcoreapp   | netcoreapp2.0 |
+
+## DOT NET CORE Hosting Model
+
+`<AspNetCoreHostingModel>InProcess</AspNetCoreHostingModel>`  specifies hosting model for application.
+
+**Below options we can use for hosting model.**
+* InProcess
+* OutOfProcess
+
+
+
