@@ -29,11 +29,27 @@ Let's understand project file content.
 
 ## DOT NET CORE Hosting Model
 
-`<AspNetCoreHostingModel>InProcess</AspNetCoreHostingModel>`  specifies hosting model for application.
+`<AspNetCoreHostingModel></AspNetCoreHostingModel>`  specifies hosting model for application.
 
 **Below options we can use for hosting model.**
 * InProcess
+* * Application is hosted inside the IIS worker process
+* * There is **only one web server**
+* * Process name is w3wp.exe OR iisexpress.exe
+* * From performance standpoint, InProcess hosting is better than OutOfProcess hosting
+
+`<AspNetCoreHostingModel>InProcess</AspNetCoreHostingModel>`  specifies hosting model for application.
+
 * OutOfProcess
+* * Kestral can be used as the internet facing server.
+* * There is **two web server**
+* * Process name is dotnet.exe
+* * Penalty of proxying requests between internal and external web server
+
+`<AspNetCoreHostingModel>OutOfProcess</AspNetCoreHostingModel>`  specifies hosting model for application.
+
+To check which process is running (web server)
+`System.Diagnostics.Process.GetCurrentProcess().ProcessName`
 
 
 
